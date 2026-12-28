@@ -1,7 +1,7 @@
 name: astrbot_plugin_persona_engine
 display_name: Persona Engine 人格引擎
 desc: 面向私聊的本地记忆、人格成长、Telegram 贴纸与语音表达
-version: v1.0.0.-rc
+version: v1.0.0-rc
 repo: https://github.com/jiutiaomin/astrbot_plugin_persona_engine
 author: Persona Engine
 astrbot_version: ">=4.30.4,<4.30.6"
