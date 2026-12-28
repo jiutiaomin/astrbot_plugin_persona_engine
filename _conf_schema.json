@@ -1,0 +1,263 @@
+{
+  "enabled": {
+    "description": "总开关",
+    "type": "bool",
+    "default": true
+  },
+  "semantic": {
+    "description": "语义检索与向量索引（需选择 Embedding 服务）",
+    "type": "bool",
+    "default": true
+  },
+  "memory": {
+    "description": "长期记忆",
+    "type": "bool",
+    "default": true
+  },
+  "relationship": {
+    "description": "关系状态",
+    "type": "bool",
+    "default": true
+  },
+  "emotion": {
+    "description": "情绪计算",
+    "type": "bool",
+    "default": true
+  },
+  "growth": {
+    "description": "人格成长（本地适配，不自动修改原生人格）",
+    "type": "bool",
+    "default": false
+  },
+  "time": {
+    "description": "时间感知",
+    "type": "bool",
+    "default": true
+  },
+  "dreaming": {
+    "description": "后台整理",
+    "type": "bool",
+    "default": true
+  },
+  "typing": {
+    "description": "正在输入",
+    "type": "bool",
+    "default": true
+  },
+  "delay": {
+    "description": "模拟短延迟（非流式）",
+    "type": "bool",
+    "default": false
+  },
+  "batch_turns": {
+    "description": "后台分析间隔",
+    "type": "int",
+    "default": 4
+  },
+  "dream_minutes": {
+    "description": "后台整理间隔（分钟）",
+    "type": "int",
+    "default": 30
+  },
+  "recall_count": {
+    "description": "最多召回数",
+    "type": "int",
+    "default": 6
+  },
+  "context_chars": {
+    "description": "记忆字符预算",
+    "type": "int",
+    "default": 1800
+  },
+  "chars_per_second": {
+    "description": "模拟输入字数/秒",
+    "type": "int",
+    "default": 25
+  },
+  "analysis_provider": {
+    "description": "后台模型 Provider ID（空则主模型）",
+    "type": "string",
+    "default": ""
+  },
+  "embedding_provider": {
+    "description": "Embedding Provider ID（空则关键词）",
+    "type": "string",
+    "default": ""
+  },
+  "dashboard_admins": {
+    "description": "允许管理的 WebUI 用户名（逗号分隔）",
+    "type": "string",
+    "default": "admin"
+  },
+  "merge": {
+    "description": "实验：Telegram 文字、图片、贴纸连发合并（默认关闭）",
+    "type": "bool",
+    "default": false
+  },
+  "merge_seconds": {
+    "description": "合并窗口秒数（0.2~5）",
+    "type": "float",
+    "default": 0.8
+  },
+  "automatic": {
+    "description": "自动记忆召回",
+    "type": "bool",
+    "default": true
+  },
+  "active": {
+    "description": "主动记忆工具",
+    "type": "bool",
+    "default": true
+  },
+  "tool_calls": {
+    "description": "每轮主动查询次数",
+    "type": "int",
+    "default": 2
+  },
+  "budget_enabled": {
+    "description": "启用后台 Token 预算限制",
+    "type": "bool",
+    "default": false
+  },
+  "daily_budget": {
+    "description": "后台每日 Token 软预算（0 禁用上限）",
+    "type": "int",
+    "default": 18000
+  },
+  "analysis_max_tokens": {
+    "description": "单次分析输出 Token 上限",
+    "type": "int",
+    "default": 600
+  },
+  "merge_mode": {
+    "description": "消息合并方式",
+    "type": "string",
+    "default": "fixed"
+  },
+  "merge_max_count": {
+    "description": "最大合并条数",
+    "type": "int",
+    "default": 8
+  },
+  "merge_max_wait": {
+    "description": "合并总等待上限（0.2~20 秒）",
+    "type": "float",
+    "default": 4.0
+  },
+  "delay_mode": {
+    "description": "延迟方式",
+    "type": "string",
+    "default": "adaptive"
+  },
+  "delay_max": {
+    "description": "最大人为延迟（秒）",
+    "type": "float",
+    "default": 2.5
+  },
+  "delay_fixed": {
+    "description": "固定等待（秒）",
+    "type": "float",
+    "default": 1.0
+  },
+  "typing_min": {
+    "description": "打字速度下限（字/秒）",
+    "type": "int",
+    "default": 20
+  },
+  "typing_max": {
+    "description": "打字速度上限（字/秒）",
+    "type": "int",
+    "default": 35
+  },
+  "delay_nonstream": {
+    "description": "启用延迟时仅对符合条件的 Telegram 私聊文本本轮关闭流式",
+    "type": "bool",
+    "default": true
+  },
+  "merge_strategy": {
+    "description": "Quiet window resets on each arrival; fixed first-arrival window optional",
+    "type": "string",
+    "default": "quiet"
+  },
+  "merge_min_seconds": {
+    "description": "Quiet countdown minimum, seconds",
+    "type": "float",
+    "default": 10.0
+  },
+  "merge_max_seconds": {
+    "description": "Quiet countdown maximum, seconds",
+    "type": "float",
+    "default": 17.0
+  },
+  "merge_limit_seconds": {
+    "description": "Optional total max seconds (0 disables; safety limit 900)",
+    "type": "float",
+    "default": 0.0
+  },
+  "merge_limit_count": {
+    "description": "Optional count limit (0 disables; safety limit 128)",
+    "type": "int",
+    "default": 0
+  },
+  "merge_policy_migrated": {
+    "type": "bool",
+    "default": false,
+    "description": "Internal: legacy merge config migration marker"
+  },
+  "art_send": {
+    "type": "bool",
+    "description": "自主表情",
+    "default": false
+  },
+  "art_learn": {
+    "type": "bool",
+    "description": "收藏 Telegram 贴纸",
+    "default": false
+  },
+  "art_vision_provider": {
+    "type": "string",
+    "description": "表情视觉模型 Provider ID（空则继承当前聊天模型）",
+    "default": ""
+  },
+  "art_vision": {
+    "type": "bool",
+    "description": "视觉分析",
+    "default": false
+  },
+  "art_frequency": {
+    "description": "合适私聊轮次允许使用贴纸的概率（0–100%）",
+    "type": "int",
+    "default": 100,
+    "hint": "0 表示不开贴纸机会，100 仍由模型决定；不绕过冷却或严肃话题限制。"
+  },
+  "art_scope_cooldown_enabled": {
+    "description": "启用会话贴纸最短发送间隔",
+    "type": "bool",
+    "default": true
+  },
+  "art_scope_cooldown_seconds": {
+    "description": "会话贴纸最短发送间隔（秒，1~86400）",
+    "type": "int",
+    "default": 90
+  },
+  "art_item_cooldown_enabled": {
+    "description": "启用同一贴纸重复间隔",
+    "type": "bool",
+    "default": true
+  },
+  "art_item_cooldown_minutes": {
+    "description": "同一贴纸重复间隔（分钟，1~1440）",
+    "type": "int",
+    "default": 15
+  },
+  "working_memory": {
+    "type": "bool",
+    "default": true,
+    "description": "短期话题与未完事项"
+  },
+  "recent_turns": {
+    "type": "int",
+    "default": 16,
+    "description": "插件回忆参考轮数（含本轮，2–32，不改宿主历史）"
+  }
+}
